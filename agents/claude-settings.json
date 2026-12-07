@@ -1,5 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "attribution": {
+    "commit": "Co-Authored-By: Agent <lorenzo+agent@nexp.be>",
+    "pr": ""
+  },
   "env": {
     "CLAUDE_CODE_THRIFTY_SONIC": "false"
   },
