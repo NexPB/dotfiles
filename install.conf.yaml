@@ -26,12 +26,6 @@
     ~/Library/Application Support/Code/User/keybindings.json:
         path: vscode/keybindings.json
         create: true
-    ~/Library/Application Support/Cursor/User/settings.json:
-        path: cursor/settings.json
-        create: true
-    ~/Library/Application Support/Cursor/User/keybindings.json:
-        path: cursor/keybindings.json
-        create: true
     ~/.config/zed/settings.json:
         path: zed/settings.json
         create: true

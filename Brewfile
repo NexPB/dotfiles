@@ -45,8 +45,6 @@ cask "figma"
 cask "firefox"
 cask "ghostty"
 cask "google-chrome"
-# Cursor; the cask was renamed upstream.
-cask "grok-build-app"
 cask "notion"
 cask "postman"
 cask "raycast"

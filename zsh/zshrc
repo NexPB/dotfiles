@@ -16,37 +16,34 @@ export PATH="$COMPOSIO_INSTALL_DIR:$PATH:$HOME/.maestro/bin"
 # Tokens and other secrets, kept out of this repo.
 [ -f "$HOME/.secrets" ] && source "$HOME/.secrets"
 
-# Cursor's agent terminal breaks on the oh-my-zsh prompt theme.
-if [[ -z "$CURSOR_AGENT" ]]; then
-  ZSH_THEME="spaceship"
-  plugins=(
-    ssh-agent
-    git
-    zsh-autosuggestions
-  )
-  [ -f "$ZSH/oh-my-zsh.sh" ] && source "$ZSH/oh-my-zsh.sh"
+ZSH_THEME="spaceship"
+plugins=(
+  ssh-agent
+  git
+  zsh-autosuggestions
+)
+[ -f "$ZSH/oh-my-zsh.sh" ] && source "$ZSH/oh-my-zsh.sh"
 
-  alias zshconfig="code ~/.zshrc"
-  alias zshreload="source ~/.zshrc"
+alias zshconfig="code ~/.zshrc"
+alias zshreload="source ~/.zshrc"
 
-  [ -f "$HOME/.claude/machine-settings.json" ] && alias claude='claude --settings ~/.claude/machine-settings.json'
+[ -f "$HOME/.claude/machine-settings.json" ] && alias claude='claude --settings ~/.claude/machine-settings.json'
 
-  alias kamal="bundle exec kamal"
-  alias phx-dev="iex -S mix phx.server"
-  alias elixir-livebook="LIVEBOOK_NODE=livebook_client@127.0.0.1 LIVEBOOK_DATA_PATH=~/livebook livebook server"
+alias kamal="bundle exec kamal"
+alias phx-dev="iex -S mix phx.server"
+alias elixir-livebook="LIVEBOOK_NODE=livebook_client@127.0.0.1 LIVEBOOK_DATA_PATH=~/livebook livebook server"
 
-  # Runs the Shopify CLI installed in the current project.
-  alias h2='$(npm prefix -s)/node_modules/.bin/shopify hydrogen'
+# Runs the Shopify CLI installed in the current project.
+alias h2='$(npm prefix -s)/node_modules/.bin/shopify hydrogen'
 
-  alias vault="cd ~/Library/Mobile\ Documents/iCloud\~md\~obsidian/Documents/Me/"
-  sync_vault() {
-    git add .
-    git commit -m "sync"
-    git push origin master
-  }
+alias vault="cd ~/Library/Mobile\ Documents/iCloud\~md\~obsidian/Documents/Me/"
+sync_vault() {
+  git add .
+  git commit -m "sync"
+  git push origin master
+}
 
-  [ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
-fi
+[ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
 
 command -v mise >/dev/null && eval "$(mise activate zsh)"
 
