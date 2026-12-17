@@ -1,0 +1,10 @@
+[user]
+	name = NexPB
+	email = 1289189+NexPB@users.noreply.github.com
+[init]
+	defaultBranch = master
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
