@@ -30,8 +30,6 @@ alias zshreload="source ~/.zshrc"
 
 alias phx-dev="iex -S mix phx.server"
 
-[ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
-
 command -v mise >/dev/null && eval "$(mise activate zsh)"
 
 # Machine-specific aliases (servers, work URLs), kept out of this repo.
