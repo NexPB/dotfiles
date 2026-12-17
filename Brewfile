@@ -20,7 +20,6 @@ brew "wget"
 
 # Languages and services
 brew "jpeg", link: true
-brew "redis"
 
 # Mobile
 brew "cocoapods"
