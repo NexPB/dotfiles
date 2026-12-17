@@ -29,7 +29,6 @@ brew "fastlane"
 cask "1password-cli"
 cask "copilot-cli"
 cask "ngrok"
-cask "wkhtmltopdf"
 
 # Fonts
 cask "font-fira-code"
