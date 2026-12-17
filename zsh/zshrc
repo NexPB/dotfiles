@@ -30,9 +30,6 @@ alias zshreload="source ~/.zshrc"
 
 alias phx-dev="iex -S mix phx.server"
 
-# Runs the Shopify CLI installed in the current project.
-alias h2='$(npm prefix -s)/node_modules/.bin/shopify hydrogen'
-
 alias vault="cd ~/Library/Mobile\ Documents/iCloud\~md\~obsidian/Documents/Me/"
 sync_vault() {
   git add .
