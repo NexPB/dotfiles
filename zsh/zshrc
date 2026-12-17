@@ -29,7 +29,6 @@ alias zshreload="source ~/.zshrc"
 [ -f "$HOME/.claude/machine-settings.json" ] && alias claude='claude --settings ~/.claude/machine-settings.json'
 
 alias phx-dev="iex -S mix phx.server"
-alias elixir-livebook="LIVEBOOK_NODE=livebook_client@127.0.0.1 LIVEBOOK_DATA_PATH=~/livebook livebook server"
 
 # Runs the Shopify CLI installed in the current project.
 alias h2='$(npm prefix -s)/node_modules/.bin/shopify hydrogen'
