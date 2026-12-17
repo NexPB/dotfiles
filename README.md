@@ -55,8 +55,8 @@ prune the dependencies it adds (`brew leaves` lists the formulae you installed y
 - [ ] Browsers: sign in to Chrome and Firefox sync. Profiles are not copied.
 - [ ] Licences: Shottr, superwhisper, and any other paid app.
 - [ ] App data worth copying from `~/Library/Application Support`: Raycast (use its
-      Export Settings & Data), Beekeeper Studio (saved connections), Stretchly, superwhisper
-      (settings; models download again).
+      Export Settings & Data), Beekeeper Studio (saved connections), superwhisper (settings;
+      models download again).
 - [ ] Install the tools that are not in Homebrew: Claude Code, git-ai, Composio CLI, Maestro, Rex.
 - [ ] Copy `~/.claude` project memory and history if you want them; settings and skills come from
       this repo.
