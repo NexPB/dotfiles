@@ -20,8 +20,6 @@ brew "wget"
 
 # Languages and services
 brew "jpeg", link: true
-brew "php@8.3", link: true
-brew "python@3.11"
 brew "redis"
 
 # Mobile
