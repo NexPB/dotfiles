@@ -53,7 +53,7 @@ prune the dependencies it adds (`brew leaves` lists the formulae you installed y
 - [ ] App data worth copying from `~/Library/Application Support`: Raycast (use its
       Export Settings & Data), Beekeeper Studio (saved connections), superwhisper (settings;
       models download again).
-- [ ] Install the tools that are not in Homebrew: Claude Code, git-ai, Maestro, Rex.
+- [ ] Install the tools that are not in Homebrew: see [APPLICATIONS.md](APPLICATIONS.md).
 - [ ] Copy `~/.claude` project memory and history if you want them; settings and skills come from
       this repo.
 - [ ] GPG: the old Mac has no private GPG keys, so there is nothing to move.
