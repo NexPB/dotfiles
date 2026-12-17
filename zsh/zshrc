@@ -30,13 +30,6 @@ alias zshreload="source ~/.zshrc"
 
 alias phx-dev="iex -S mix phx.server"
 
-alias vault="cd ~/Library/Mobile\ Documents/iCloud\~md\~obsidian/Documents/Me/"
-sync_vault() {
-  git add .
-  git commit -m "sync"
-  git push origin master
-}
-
 [ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
 
 command -v mise >/dev/null && eval "$(mise activate zsh)"
