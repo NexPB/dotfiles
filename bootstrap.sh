@@ -75,5 +75,5 @@ fi
 if [ "$APPLY_MACOS" = yes ]; then "$DOTFILES/macos.sh"; else echo "skipped (run ./macos.sh later)"; fi
 
 step "Done"
-[ -f "$HOME/.secrets" ] || echo "Create ~/.secrets (chmod 600) with your tokens; see README."
+[ -f "$HOME/.secrets" ] || echo "Create ~/.secrets (chmod 600) with your tokens; see SETUP.md."
 echo "Open a new terminal to load the shell config."
