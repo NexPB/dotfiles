@@ -46,7 +46,7 @@ prune the dependencies it adds (`brew leaves` lists the formulae you installed y
       `git remote set-url origin git@github.com:NexPB/dotfiles.git`.
 - [ ] `~/.npmrc` and `~/.netrc` hold auth tokens: copy them, or log in again (`npm login`,
       `heroku login`).
-- [ ] Sign in: 1Password, `gh auth login`, Claude, Slack, Spark, Notion, Figma, Discord, Docker,
+- [ ] Sign in: 1Password, `gh auth login`, Claude, Spark, Notion, Figma, Discord, Docker,
       Postman, Cloudflare WARP, `cloudflared tunnel login`, `ngrok config add-authtoken`.
 - [ ] Browsers: sign in to Chrome and Firefox sync. Profiles are not copied.
 - [ ] Licences: Shottr, superwhisper, and any other paid app.

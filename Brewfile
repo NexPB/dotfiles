@@ -55,10 +55,6 @@ cask "zed"
 
 # App Store (sign in to the App Store first)
 mas "Developer", id: 640199958
-mas "iMovie", id: 408981434
-mas "Numbers", id: 409203825
-mas "Slack", id: 803453959
-mas "Spark", id: 1176895641
 mas "Transporter", id: 1450874784
 mas "Xcode", id: 497799835
 
