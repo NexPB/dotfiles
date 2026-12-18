@@ -36,8 +36,6 @@ prune the dependencies it adds (`brew leaves` lists the formulae you installed y
 - `~/.secrets`: `export NAME=value` lines for tokens (`chmod 600`). Never commit it.
 - `~/.zshrc.local`: aliases with server addresses and work URLs.
 - `~/.ssh/config.local`: private SSH hosts. `./install` seeds an empty one.
-- `~/.claude/machine-settings.json`: Claude Code settings for this Mac only (the Rex hook, the
-  Shopify plugin). The `claude` alias passes it with `--settings` only when the file exists.
 
 ## Manual checklist
 
@@ -46,10 +44,9 @@ prune the dependencies it adds (`brew leaves` lists the formulae you installed y
       `ssh-keygen -t ed25519` and add it to GitHub and to each server. Never copy `known_hosts`.
 - [ ] Switch this repo's remote to SSH once a key works:
       `git remote set-url origin git@github.com:NexPB/dotfiles.git`.
-- [ ] `~/.npmrc` and `~/.netrc` hold auth tokens: copy them, or log in again (`npm login`,
-      `heroku login`).
+- [ ] `~/.npmrc` holds auth tokens: copy it
 - [ ] Sign in: 1Password, `gh auth login`, Claude, Spark, Notion, Figma, Discord, Docker,
-      Postman, Cloudflare WARP, `cloudflared tunnel login`, `ngrok config add-authtoken`.
+      Cloudflare WARP, `cloudflared tunnel login`, `ngrok config add-authtoken`.
 - [ ] Browsers: sign in to Chrome and Firefox sync. Profiles are not copied.
 - [ ] Licences: Shottr, superwhisper, and any other paid app.
 - [ ] App data worth copying from `~/Library/Application Support`: Raycast (use its
