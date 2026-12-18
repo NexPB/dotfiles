@@ -37,6 +37,13 @@ defaults write NSGlobalDomain AppleInterfaceStyle -string Dark        # Dark mod
 defaults write com.apple.screencapture location -string "$HOME/Desktop"   # Save screenshots to the Desktop.
 defaults write com.apple.screencapture showsClicks -bool true             # Show clicks in screen recordings.
 
+# Open text and config files in Zed instead of Xcode. Needs duti from the Brewfile.
+duti -s dev.zed.Zed net.daringfireball.markdown all
+duti -s dev.zed.Zed public.comma-separated-values-text all
+for ext in md markdown txt json yaml yml toml sh zsh log csv; do
+  duti -s dev.zed.Zed ".$ext" all
+done
+
 # Restart the affected apps so they load the new values.
 killall Dock Finder SystemUIServer 2>/dev/null || true
 
