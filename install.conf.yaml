@@ -8,6 +8,24 @@
     - ~/.vscode/extensions
     - ~/.local/bin
 - link:
+    ~/.zshrc: zsh/zshrc
+    ~/.zprofile: zsh/zprofile
+    ~/.zshenv: zsh/zshenv
+    ~/.config/git/config:
+        path: git/config
+        create: true
+    ~/.config/git/ignore:
+        path: git/ignore
+        create: true
+    ~/.config/gh/config.yml:
+        path: gh/config.yml
+        create: true
+    ~/Library/Application Support/Code/User/settings.json:
+        path: vscode/settings.json
+        create: true
+    ~/.config/zed/settings.json:
+        path: zed/settings.json
+        create: true
     ~/.local/bin/phx-up: bin/phx-up
     ~/.config/ghostty/config: ghostty/config
     ~/.config/mise/config.toml:

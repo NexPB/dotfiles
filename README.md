@@ -2,6 +2,8 @@
 
 My personal dotfiles.
 
+See [SETUP.md](SETUP.md) to set up a new Mac.
+
 ## Dotbot
 
 This repository uses [Dotbot](https://github.com/anishathalye/dotbot) to bootstrap my dotfiles.

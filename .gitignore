@@ -1,0 +1,16 @@
+.DS_Store
+
+.secrets
+.env
+.env.*
+.npmrc
+.netrc
+gh/hosts.yml
+
+.ssh/*
+!.ssh/config
+!.ssh/config.local
+id_*
+*.pem
+*.key
+known_hosts*
