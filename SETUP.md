@@ -36,6 +36,8 @@ prune the dependencies it adds (`brew leaves` lists the formulae you installed y
 - `~/.secrets`: `export NAME=value` lines for tokens (`chmod 600`). Never commit it.
 - `~/.zshrc.local`: aliases with server addresses and work URLs.
 - `~/.ssh/config.local`: private SSH hosts. `./install` seeds an empty one.
+- `~/.claude/machine-settings.json`: Claude Code settings for this Mac only (the Rex hook, the
+  Shopify plugin). The `claude` alias passes it with `--settings` only when the file exists.
 
 ## Manual checklist
 
